@@ -30,7 +30,7 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  z-index: 1001;
+  z-index: 997;
 }
 
 .nav-links {
@@ -62,7 +62,7 @@
   border: none;
   cursor: pointer;
   padding: 0;
-  z-index: 1001;
+  z-index: 1000;
   position: relative;
 }
 
